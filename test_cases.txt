@@ -1,0 +1,34 @@
+--- Student Grade Calculator ---
+
+Enter the student's marks (0-100) or 'q' to quit: 95
+
+Results:
+Grade: A
+Feedback: Phenomenal work! You've mastered this material.
+
+Enter the student's marks (0-100) or 'q' to quit: 85
+
+Results:
+Grade: B
+Feedback: Great job! You're showing a strong understanding.
+
+Enter the student's marks (0-100) or 'q' to quit: 75
+
+Results:
+Grade: C
+Feedback: Good effort. You're on the right track—keep pushing!
+
+Enter the student's marks (0-100) or 'q' to quit: 65
+
+Results:
+Grade: D
+Feedback: You passed, but there's room to grow. Let's review the basics.
+
+Enter the student's marks (0-100) or 'q' to quit: 55
+
+Results:
+Grade: F
+Feedback: Don't be discouraged. Failure is just a setup for a comeback. Let's try a new study strategy!
+
+Enter the student's marks (0-100) or 'q' to quit: q
+Exiting program. Happy learning!
